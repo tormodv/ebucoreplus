@@ -11416,11 +11416,6 @@ time:Instant rdf:type owl:Class ;
                                owl:hasValue <http://www.opengis.net/def/uom/ISO-8601/0/Gregorian>
                              ] ,
                              [ rdf:type owl:Restriction ;
-                               owl:onProperty ec:hasStartDateTime ;
-                               owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                               owl:onClass time:Instant
-                             ] ,
-                             [ rdf:type owl:Restriction ;
                                owl:onProperty time:inXSDDateTimeStamp ;
                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                owl:onDataRange xsd:dateTimeStamp
